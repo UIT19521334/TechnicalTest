@@ -1,0 +1,2 @@
+namespace TechnicalTest.Application.Interfaces;
+public interface IActivityLogger { Task LogActivityAsync(int companyId, int transactionId, string transactionValue, int tableType, int actionType, int headId, string remarks, string userName); }
